@@ -20,7 +20,7 @@
 
 应用包名：`com.hanxirui.wordatlas.ket`。独立商品 ID：`ket_full_unlock`。固定前 100 个词永久免费；可选人民币 9 元一次购买，永久解锁本款完整 1894 个学习词形（包含免费 100 词）。
 
-## 我爱背PET
+## PET词汇手册
 
 应用包名：`com.hanxirui.wordatlas.pet`。独立商品 ID：`pet_full_unlock`。固定前 100 个词永久免费；可选人民币 9 元一次购买，永久解锁本款完整 3450 个学习词形（包含免费 100 词）。
 
