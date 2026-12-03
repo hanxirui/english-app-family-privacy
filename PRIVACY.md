@@ -8,11 +8,11 @@
 
 应用包名：`com.hanxirui.wordatlas.primary`。独立商品 ID：`primary_full_unlock`。固定前 100 个词永久免费；可选人民币 9 元一次购买，永久解锁本款完整 523 个学习词形（包含免费 100 词）。
 
-## 我爱背初中英语
+## 初中英语听写本
 
 应用包名：`com.hanxirui.wordatlas.junior`。独立商品 ID：`junior_full_unlock`。固定前 100 个词永久免费；可选人民币 9 元一次购买，永久解锁本款完整 1649 个学习词形（包含免费 100 词）。
 
-## 我爱背高中英语
+## 高中英语语境练词
 
 应用包名：`com.hanxirui.wordatlas.senior`。独立商品 ID：`senior_full_unlock`。固定前 100 个词永久免费；可选人民币 9 元一次购买，永久解锁本款完整 3166 个学习词形（包含免费 100 词）。
 
@@ -32,7 +32,7 @@
 
 应用包名：`com.hanxirui.wordatlas.cet6`。独立商品 ID：`cet6_full_unlock`。固定前 100 个词永久免费；可选人民币 9 元一次购买，永久解锁本款完整 8005 个学习词形（包含免费 100 词）。
 
-## 我爱背考研
+## 考研英语词义辨析
 
 应用包名：`com.hanxirui.wordatlas.postgraduate`。独立商品 ID：`postgraduate_full_unlock`。固定前 100 个词永久免费；可选人民币 9 元一次购买，永久解锁本款完整 5392 个学习词形（包含免费 100 词）。
 
